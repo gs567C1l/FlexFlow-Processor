@@ -1,0 +1,12 @@
+22/05/2026, 09:15 - +351 912 345 678: Bom dia, preciso de ajuda para regularizar a minha situação em Portugal
+22/05/2026, 09:16 - EC Consultoria: Bom dia! Claro, pode dizer-me o seu nome completo?
+22/05/2026, 09:16 - +351 912 345 678: Sou Maria João Santos
+22/05/2026, 09:17 - EC Consultoria: Obrigada Maria. Qual é o seu NIF?
+22/05/2026, 09:17 - +351 912 345 678: O meu NIF é 987654321
+22/05/2026, 09:18 - EC Consultoria: E qual é a sua situação actual? Tem visto?
+22/05/2026, 09:18 - +351 912 345 678: Tenho visto de turista mas já expirou, preciso de autorização de residência
+22/05/2026, 09:19 - +351 912 345 678: Também preciso de abrir actividade para passar recibos verdes
+22/05/2026, 09:20 - EC Consultoria: Percebo. Vamos tratar da renovação de residência e abertura de actividade.
+22/05/2026, 09:20 - +351 912 345 678: Quanto custa?
+22/05/2026, 09:21 - EC Consultoria: Renovação de residência são 250€ e abertura de actividade 90€
+22/05/2026, 09:21 - +351 912 345 678: Perfeito, como posso enviar os documentos?
